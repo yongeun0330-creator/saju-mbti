@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local dev
+.claude/
+*.log
+
+# Node (혹시 나중에)
+node_modules/
+
+# Python (사용 안 하지만 만약을 위해)
+__pycache__/
+*.pyc
+
+# Env
+.env
+.env.local
